@@ -20,32 +20,21 @@ Tools Used:
 - Pandas (where required)
 - CSV and Parquet file formats
 
-Data Processing Steps
+Data Processing Steps:
 The following operations were performed as part of this project:
-
 Data Loading: Imported the large CSV dataset into Databricks using PySpark.
-
 Data Understanding: Examined the dataset structure, columns, records, and schema.
-
 Schema Validation: Used StructType and StructField to define and validate the data types.
-
 Corrupt Record Detection: Identified malformed records using Spark CSV reading options.
-
 Data Quality Analysis: Checked missing values, duplicate records, and invalid values.
-
 Data Cleaning: Removed unnecessary spaces and corrected inconsistent values.
-
 Data Transformation: Renamed columns, extracted date and time information, and created new useful columns.
-
-Missing Value Handling: Handled missing categorical values and retained numeric nulls where appropriate.
-
+Missing Value Handling: Handled missing categorical values and retained numeric nulls where appropriate.\
 Duplicate Removal: Identified and removed duplicate accident records.
-
 Data Analysis: Analyzed accidents based on severity, state, year, weather conditions, and time.
-
 Data Validation: Checked the final schema, record count, null values, and duplicates.
 
-Output Storage
+Output Storage:
 After completing the cleaning and transformation process, the final processed dataset was saved in Parquet format.
 Parquet provides efficient storage, compression, and faster data access compared to CSV. The saved dataset was read again to verify its schema and record count.
 
@@ -57,8 +46,6 @@ Year-wise accident trends.
 Weather conditions associated with accidents.
 Accident frequency based on time and day.
 
-
 Conclusion
 This project demonstrates the use of Apache PySpark for large-scale data processing. Through data cleaning, transformation, validation, and analysis, the project converts raw accident data into a structured and useful dataset.
-
 It also provides practical experience in handling large datasets and storing processed data efficiently using arquet format.
