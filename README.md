@@ -58,7 +58,7 @@ Weather conditions associated with accidents.
 Accident frequency based on time and day.
 
 
-Conclusion:
+Conclusion
 This project demonstrates the use of Apache PySpark for large-scale data processing. Through data cleaning, transformation, validation, and analysis, the project converts raw accident data into a structured and useful dataset.
 
 It also provides practical experience in handling large datasets and storing processed data efficiently using arquet format.
