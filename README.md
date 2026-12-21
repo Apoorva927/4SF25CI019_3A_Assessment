@@ -26,17 +26,29 @@ Tools Used:
 Data Processing Steps:
 
 The following operations were performed as part of this project:
+
 Data Loading: Imported the large CSV dataset into Databricks using PySpark.
+
 Data Understanding: Examined the dataset structure, columns, records, and schema.
+
 Schema Validation: Used StructType and StructField to define and validate the data types.
+
 Corrupt Record Detection: Identified malformed records using Spark CSV reading options.
+
 Data Quality Analysis: Checked missing values, duplicate records, and invalid values.
+
 Data Cleaning: Removed unnecessary spaces and corrected inconsistent values.
+
 Data Transformation: Renamed columns, extracted date and time information, and created new useful columns.
-Missing Value Handling: Handled missing categorical values and retained numeric nulls where appropriate.\
+
+Missing Value Handling: Handled missing categorical values and retained numeric nulls where appropriate.
+
 Duplicate Removal: Identified and removed duplicate accident records.
+
 Data Analysis: Analyzed accidents based on severity, state, year, weather conditions, and time.
+
 Data Validation: Checked the final schema, record count, null values, and duplicates.
+
 
 Output Storage:
 
